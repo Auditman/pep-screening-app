@@ -1,5 +1,12 @@
 # PEP Screening Automation Tool
 
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Status](https://img.shields.io/badge/Status-Prototype-yellow)
+![Compliance](https://img.shields.io/badge/Focus-Regulatory%20Compliance-green)
+![License](https://img.shields.io/badge/License-Private-lightgrey)
+
+> Compliance‑focused Python tool for automated PEP screening and audit workflow prototyping.
+
 ## Overview
 This project is a Python-based application designed to automate **Politically Exposed Person (PEP) screening** for audit and compliance workflows. It helps audit firms and financial teams streamline due diligence by integrating structured search logic and third-party Fetcher APIs.
 
